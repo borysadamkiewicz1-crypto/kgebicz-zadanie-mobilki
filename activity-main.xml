@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/glowny"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/duzyNapis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#BBDEFB"
+        android:padding="12dp"
+        android:text="Przykladowy duzy napis"
+        android:textColor="#000000"
+        android:textSize="24sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_margin="12dp"
+        android:background="#999999" />
+
+    <View
+        android:id="@+id/niebieskiKwadrat"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:background="#FF9800" />
+
+    <TextView
+        android:id="@+id/wartoscKwadratu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="8dp"
+        android:text="Wartosc: 100%" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/minus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-10%" />
+
+        <Button
+            android:id="@+id/plus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+10%" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/wartoscSuwaka"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Przezroczystosc: 100%" />
+
+    <SeekBar
+        android:id="@+id/pasekPierwszy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="100" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_margin="12dp"
+        android:background="#999999" />
+
+    <LinearLayout
+        android:id="@+id/panel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#2196F3"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <TextView
+            android:id="@+id/tekstPanelu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jakis tekst w srodku"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/kliknijPanel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kliknij mnie" />
+    </LinearLayout>
+
+    <RadioGroup
+        android:id="@+id/wyborZmiany"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <RadioButton
+            android:id="@+id/tylkoTlo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="tylko tło" />
+
+        <RadioButton
+            android:id="@+id/tylkoTekst"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="tylko tekst" />
+
+        <RadioButton
+            android:id="@+id/calyPanel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="cały panel" />
+    </RadioGroup>
+
+    <SeekBar
+        android:id="@+id/pasekDrugi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="100" />
+
+</LinearLayout>
